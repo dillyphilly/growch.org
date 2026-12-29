@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Growch | We're here to make plogging sexy</title>
+<title>Growch</title>
 <meta name="description" content="Plogging is picking up litter while you jog. Growch is here to make it sexy, with epic Trash Runs and a cleaner planet in mind.">
-<meta property="og:title" content="Growch: we're here to make plogging sexy">
-<meta property="og:description" content="Run. Pick up litter. Look good doing it.">
+<meta property="og:title" content="Growch">
 <meta property="og:url" content="https://growch.org/">
 <meta property="og:type" content="website">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -18,7 +19,7 @@
     <p class="logo">growch</p>
     <h1>We're here to make plogging <em>sexy</em>.</h1>
     <p class="lead">Run your route. Leave it cleaner. Look good doing it.</p>
-    <a class="button" href="mailto:hello@growch.org">Say hello</a>
+    <a class="button" href="#contact">Say hello</a>
   </div>
 </header>
 <main>
@@ -49,14 +50,22 @@
     </div>
   </section>
 
-  <section class="contact">
+  <section class="contact" id="contact">
     <div class="wrap">
       <h2>Want in?</h2>
-      <p>Questions, ideas, or a route that needs some love? Email us.</p>
-      <a class="button" href="mailto:hello@growch.org">hello@growch.org</a>
+      <p>Questions, ideas, or a route that needs some love? Send us a note.</p>
+      <form action="/api/contact" method="post">
+        <label>Name <input name="name" autocomplete="name" maxlength="100" required></label>
+        <label>Email <input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+        <label>Message <textarea name="message" rows="5" maxlength="4000" required></textarea></label>
+        <label class="trap" aria-hidden="true">Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>
+        <button class="button" type="submit">Send</button>
+        <p class="status" role="status"></p>
+      </form>
     </div>
   </section>
 </main>
 <footer class="wrap"><p>&copy; 2026 Growch</p></footer>
+<script src="/contact.js"></script>
 </body>
 </html>

@@ -1,7 +1,10 @@
 {
   "name": "growch",
   "compatibility_date": "2026-12-29",
-  "assets": { "directory": "./public" },
+  "main": "src/worker.js",
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "send_email": [{ "name": "EMAIL" }],
+  "observability": { "enabled": true },
   "routes": [
     { "pattern": "growch.org", "custom_domain": true },
     { "pattern": "www.growch.org", "custom_domain": true }
