@@ -5,7 +5,7 @@ body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.6 system-ui,-
 a{color:inherit;text-underline-offset:3px}
 .hero,.contact{background:var(--green);color:#fff}
 .hero{padding:28px 0 80px}
-.logo{margin:0 0 64px;font-weight:800;font-size:1.5rem;letter-spacing:-.02em}
+.logo{display:flex;align-items:center;gap:10px;margin:0 0 56px;font-weight:800;font-size:1.5rem;letter-spacing:-.02em}
 h1{margin:0 0 20px;font-size:clamp(2.6rem,10vw,5.5rem);line-height:1;letter-spacing:-.04em;max-width:11em}
 h1 em{color:var(--hot);font-family:Georgia,"Times New Roman",serif}
 .lead{font-size:1.25rem;margin:0 0 32px}
