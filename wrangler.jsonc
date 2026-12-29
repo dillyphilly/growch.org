@@ -1,0 +1,9 @@
+{
+  "name": "growch",
+  "compatibility_date": "2026-12-29",
+  "assets": { "directory": "./public" },
+  "routes": [
+    { "pattern": "growch.org", "custom_domain": true },
+    { "pattern": "www.growch.org", "custom_domain": true }
+  ]
+}
